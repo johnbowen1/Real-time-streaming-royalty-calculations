@@ -230,7 +230,6 @@
         })
     )
 )
-
 ;; Distribute royalties to collaborators
 (define-public (distribute-royalty (content-id uint) (beneficiary principal))
     (let
