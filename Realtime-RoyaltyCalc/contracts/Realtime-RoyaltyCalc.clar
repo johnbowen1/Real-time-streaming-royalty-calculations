@@ -160,7 +160,6 @@
         ))
     )
 )
-
 ;; Stream content (listener pays for stream)
 (define-public (stream-content (content-id uint))
     (let
