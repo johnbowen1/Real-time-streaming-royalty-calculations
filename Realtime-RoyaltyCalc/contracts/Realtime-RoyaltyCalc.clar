@@ -293,7 +293,6 @@
         ))
     )
 )
-
 ;; Admin function to update platform fee
 (define-public (update-platform-fee (new-fee uint))
     (begin
