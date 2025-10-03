@@ -262,7 +262,6 @@
         (ok royalty-amount)
     )
 )
-
 ;; Withdraw earnings
 (define-public (withdraw-earnings (amount uint))
     (let
