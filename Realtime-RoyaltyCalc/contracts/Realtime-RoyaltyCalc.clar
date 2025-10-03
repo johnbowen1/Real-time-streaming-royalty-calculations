@@ -117,7 +117,6 @@
         ))
     )
 )
-
 ;; Create new content item
 (define-public (create-content (title (string-ascii 100)) (price-per-stream uint))
     (let
