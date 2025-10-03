@@ -101,7 +101,6 @@
 )
 
 ;; Public functions
-
 ;; Register as a content creator
 (define-public (register-creator)
     (let
