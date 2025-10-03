@@ -142,7 +142,6 @@
         (ok content-id)
     )
 )
-
 ;; Add royalty split for collaborators
 (define-public (add-royalty-split (content-id uint) (beneficiary principal) (percentage uint))
     (let
